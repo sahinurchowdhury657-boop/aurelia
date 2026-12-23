@@ -1,4 +1,0 @@
-# Adsterra ads.txt — replace the placeholders with the values from
-# your Adsterra dashboard (Websites → your site → ads.txt).
-# Format: adsterra.com, <YOUR_PUBLISHER_ID>, DIRECT
-adsterra.com, 6304902, DIRECT
