@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ink" data-accent="gold">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Aurelia</title>
+<meta name="description" content="Get in touch with the Aurelia team." />
+<meta name="theme-color" content="#07070a" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<script>
+  (function(){try{
+    var t=localStorage.getItem("aurelia-theme")||"ink";
+    var a=localStorage.getItem("aurelia-accent")||"gold";
+    document.documentElement.setAttribute("data-theme",t);
+    document.documentElement.setAttribute("data-accent",a);
+  }catch(e){}})();
+</script>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true">
+  <span class="orb orb--gold"></span>
+  <span class="orb orb--violet"></span>
+</div>
+
+<header class="nav is-stuck">
+  <a class="brand" href="index.html" aria-label="Aurelia home">
+    <span class="brand__mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 27H4L16 3Z" stroke="currentColor" stroke-width="1.4"/><path d="M16 11 22 23H10l6-12Z" fill="currentColor" opacity=".9"/></svg></span>
+    <span class="brand__name">Aurelia</span>
+  </a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="index.html#work">Templates</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#faq">FAQ</a>
+  </nav>
+  <div class="nav__right">
+    <a class="btn btn--small btn--gold" href="aurelia-starter.zip">Download</a>
+  </div>
+</header>
+
+<main class="page">
+  <p class="page__kicker">Say hello</p>
+  <h1 class="page__title">Let&rsquo;s<br /><em>talk.</em></h1>
+  <p class="page__meta">Last updated: 23 December 2026</p>
+  <div class="page__body">
+
+<p class="page__intro">We read every message. Replies usually take one to two working days.</p>
+
+<div class="contact-grid">
+  <a class="contact-card" href="mailto:hello@aurelia.design">
+    <span class="contact-card__ico">✉</span>
+    <b>Email</b>
+    <span>hello@aurelia.design</span>
+    <small>Licensing, refunds, general questions</small>
+  </a>
+  <a class="contact-card" href="mailto:support@aurelia.design">
+    <span class="contact-card__ico">?</span>
+    <b>Template support</b>
+    <span>support@aurelia.design</span>
+    <small>Bugs, setup help, customisation</small>
+  </a>
+  <a class="contact-card" href="mailto:privacy@aurelia.design">
+    <span class="contact-card__ico">◈</span>
+    <b>Privacy requests</b>
+    <span>privacy@aurelia.design</span>
+    <small>Data access or deletion requests</small>
+  </a>
+  <a class="contact-card" href="mailto:ads@aurelia.design">
+    <span class="contact-card__ico">◆</span>
+    <b>Advertising</b>
+    <span>ads@aurelia.design</span>
+    <small>Partnership and ad placement enquiries</small>
+  </a>
+</div>
+
+<section>
+  <h2>Before you write</h2>
+  <ul>
+    <li>Include the template name and your browser if you are reporting a bug.</li>
+    <li>For licensing questions, mention whether the work is for a client.</li>
+    <li>We do not offer custom development, but we can point you to where to change things.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>No forms on purpose</h2>
+  <p>This site has no server-side form. A plain email reaches us fastest and means we never store your details.</p>
+</section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <a class="brand" href="index.html">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3 28 27H4L16 3Z" stroke="currentColor" stroke-width="1.4"/><path d="M16 11 22 23H10l6-12Z" fill="currentColor" opacity=".9"/></svg></span>
+      <span class="brand__name">Aurelia</span>
+    </a>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="contact.html">Contact</a>
+      <a href="ads.txt">ads.txt</a>
+    </nav>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Aurelia Studio.</span>
+    <span>Made with vanilla HTML &amp; CSS</span>
+  </div>
+</footer>
+</body>
+</html>
